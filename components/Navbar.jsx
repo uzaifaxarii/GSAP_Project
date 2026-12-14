@@ -7,21 +7,22 @@ const Navbar = () => {
     useGSAP(()=>{
         const navTween = gsap.timeline({
             scrollTrigger: {
-                trigger: 'nav',
-                start: 'bottom top'
+                trigger: '#nav',
+                start: 'bottom top',
+                scrub: true
             }
         });
 
-        navTween.fromTo('nav',{backgroundColor: 'transparent'}, {
-            backgroundColor: '00000050',
-            backgroundFilter: "blur(10px)",
+        navTween.fromTo('#nav',{backgroundColor: 'transparent'}, {
+            backgroundColor: '#00000050',
+            backdropFilter: "blur(10px)",
             duration: 1,
             ease: 'power1.inOut'
         });
     })
   return (
-    <nav>
-        <div>
+    <nav className='w-full flex justify-center items-center'>
+        <div className='md:mt-22 px-6 rounded-xl fixed w-[95%] mt-33' id='nav'>
             <a href="#home" className='flex items-center gap-2'>
                 <img src="/images/logo.png" alt="" />
                 <p>Velvet Pour</p>

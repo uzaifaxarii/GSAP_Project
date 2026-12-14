@@ -18,7 +18,7 @@ const Cocktails = () => {
             x: -100, y: 100
         })
         .from('#c-right-leaf', {
-            x: -10, y: 100
+            x: 100, y: 100
         })
     })
   return (
